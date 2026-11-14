@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 361"
+  short_description: "渐变色条图标：纯黑底上一摞从暖亮到冷深的横色条，右上立一个平涂小图标"
+  default_prompt: "Use $xxd-panel-361 to turn my photo into Gradient Stripe Icon artwork."

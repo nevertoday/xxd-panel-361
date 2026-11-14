@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 361｜Gradient Stripe Icon: keeps the photo and rebuilds its most recognisable subject, outline and pose as one small flat silhouette icon, filled with the top bar's colour and drawn inside with only a few thin black lines, at the upper right of equal-height horizontal bars on pure black. The bars run from the left edge and end together on the right with the same narrow black gap; the top bar is brightest and warmest, and each bar below is darker and cooler, in colours from the photo. Above the bars a bilingual title stacks thin type over bold sans-serif; below sit a boxed character, dotted words and a large number with a small time unit, in one warm light colour. A scene becomes one object. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-361 or asks for gradient colour bars, a flat icon on black, or a printed T-shirt graphic from a photo.",
+  "short_description": "渐变色条图标：纯黑底上一摞从暖亮到冷深的横色条，右上立一个平涂小图标",
+  "zh-CN": {
+    "name": "渐变色条图标",
+    "tagline": "把照片主体收成平涂小图标，立在从暖亮到冷深的一叠横色条上。",
+    "look": "照片里最认得出的主体、轮廓、结构和姿态被收成几块圆润剪影，合成一个单色小图标，人、动物、建筑和器物都一样：整块平涂成最上面那条色条的颜色，里面只留几根黑色细线。图标立在色条右上方，头顶留一点空，小到不压住色条，也不碰到上方照片的底边。中部是一摞等高的横向粗色条，从左边缘排开，右侧齐齐收住，条间是同样窄的黑缝；最上一条最亮最暖，往下逐条变深变冷，照片偏冷时整列跟着偏冷，底是干净的纯黑，像黑 T 恤上的一块印花。色条上方叠着双语标题，细字在上，粗壮的无衬线大字在下，是主角此刻的一句口号，不念画里东西的名字；色条下方一个方框里一个大字，旁边几行用圆点隔开的短词，右下是一个粗数字和一行小字时间单位，字色是画面里的暖浅色，中文用简体。",
+    "traits": [
+      "等高的横向粗色条",
+      "从暖亮到冷深",
+      "圆润的单色平涂图标",
+      "图标里的黑色细线",
+      "干净的纯黑底",
+      "双语叠放标题"
+    ],
+    "good": [
+      "轮廓和姿态清楚的一件主体：骑车的人、一只猫、一栋房子、一辆自行车",
+      "能收成圆润剪影的器物或小爱好：相机、唱片、球拍、一盆植物",
+      "构图差、背景乱或主体很小的照片，周围会被删掉，只留图标"
+    ],
+    "poor": [
+      "整条街、一群人或好几件同样要紧的东西都要留下的照片，场景只取一个单体",
+      "想在图标里保留照片的细节、光影或材质",
+      "想要彩虹全色相的色条、带颜色或带场景的底，或把字铺满画面"
+    ]
+  },
+  "en": {
+    "name": "Gradient Stripe Icon",
+    "tagline": "Turns your photo's subject into one flat icon above bars that run from warm and bright to cool and dark.",
+    "look": "The most recognisable subject, outline, structure and pose becomes one small flat icon made of a few rounded silhouette masses — a person, an animal, a building or an object, all handled the same way — filled with the colour of the top bar and drawn inside with only a few thin black lines. The icon stands at the upper right of the bars, with a little space above the head, small enough not to cover them and not to meet the edge where the photograph ends. Across the middle, equal-height thick horizontal bars run from the left edge and finish in one line on the right, with the same narrow black gap between them; the top bar is the brightest and warmest, each bar below turns darker and cooler, and a cool photograph cools the whole column, on clean pure black, like a graphic printed on a black T-shirt. Above the bars a bilingual title is stacked, thin type over a bold sans-serif line, a slogan in the subject's voice that does not name what is drawn; below the bars a box holds one large character beside a few short dotted words, and the lower right has one heavy number with a small time unit, all in one warm light colour, with Chinese in simplified characters.",
+    "traits": [
+      "Equal-height horizontal bars",
+      "Warm-bright to cool-dark",
+      "One rounded flat icon",
+      "Thin black lines inside",
+      "Clean pure-black field",
+      "Stacked bilingual title"
+    ],
+    "good": [
+      "One subject with a clear outline and pose: a person on a bicycle, a cat, a house, a bike",
+      "An object or small hobby that can become a rounded silhouette: a camera, a record, a racket, a potted plant",
+      "Photos with weak framing, a messy background or a tiny subject, which lose the surroundings and keep the icon"
+    ],
+    "poor": [
+      "A whole street, a crowd, or several things that all need to stay, since a scene keeps only one object",
+      "Requests to keep the photograph's detail, light or material inside the icon",
+      "Requests for a full-hue rainbow, a coloured or scenic ground, or type spread across the picture"
+    ]
+  },
+  "ja": {
+    "name": "グラデーション色帯アイコン",
+    "tagline": "写真の主役を平塗りの小さなアイコンにし、明るい暖色から暗い寒色へ変わる横帯の右上に立たせます。",
+    "look": "写真でいちばん見分けのつく主体、輪郭、構造、姿勢を、人でも動物でも建物でも器物でも同じように、角の丸い剪影をいくつか合わせた単色の小さなアイコンにし、いちばん上の色帯の色でべったり塗って、中には黒い細い線を数本だけ残します。アイコンは色帯の右上に、頭の上へ少し空きを残して立ち、色帯に被さらず、上の写真の下端にも触れません。画面の中ほどでは、高さの揃った太い横帯が左端から出て右側で揃って止まり、帯のあいだは同じ細い黒い隙間で、一番上が最も明るく暖かく、下へ行くほど暗く冷たくなり、写真が寒色なら列も寒色に寄り、地はきれいな純黒で、黒い T シャツのプリントのように見えます。色帯の上には二言語の題が重なり、細い字の下に太いサンセリフの大字が来て、描いた物の名前ではなく主役の今のスローガンになり、色帯の下は枠に入った大きな一字と中黒で区切った短い語、右下は太い数字と小さな時間の単位で、字は画面の暖かい淡い色、中国語は簡体字です。",
+    "traits": [
+      "高さの揃った太い横帯",
+      "明るい暖色から暗い寒色へ",
+      "丸い単色の平塗りアイコン",
+      "中の黒い細い線",
+      "きれいな純黒の地",
+      "二言語を重ねた題"
+    ],
+    "good": [
+      "輪郭と姿勢がはっきりした一つもの：自転車の人、猫、家、自転車",
+      "丸いシルエットに収まる道具や小さな趣味：カメラ、レコード、ラケット、鉢植え",
+      "構図が弱い、背景が散らかっている、主体が小さい写真（周囲を消してアイコンだけにします）"
+    ],
+    "poor": [
+      "通り全体、人混み、同じくらい大事なものがいくつもある写真（場面からは一つだけ残します）",
+      "アイコンに写真の細部や光、質感を残したい場合",
+      "虹の全色相の色帯、色のついた地や風景の入った地、文字で埋めたい場合"
+    ]
+  },
+  "ko": {
+    "name": "그라데이션 색띠 아이콘",
+    "tagline": "사진 속 주인공을 평칠한 작은 아이콘으로 만들어, 밝고 따뜻한색에서 어둡고 차가운색으로 내려가는 가로띠 오른쪽 위에 세웁니다.",
+    "look": "사진에서 가장 알아보기 쉬운 주인공과 윤곽, 구조, 자세를, 사람이든 동물이든 건물이든 물건이든 같이, 둥근 실루엣 몇 덩이의 작은 단색 아이콘으로 만들고 맨 위 색띠의 색으로 통째로 평칠하며 안에는 검은 가는 선만 몇 개 남깁니다. 아이콘은 색띠 오른쪽 위에 서고 머리 위에 빈칸을 조금 두며, 색띠를 가리지 않고 위쪽 사진의 아랫변에도 닿지 않습니다. 가운데는 높이가 같은 굵은 가로 색띠가 왼쪽 끝에서 나와 오른쪽에서 한 줄로 멈추고, 띠 사이는 똑같이 좁은 검은 틈이며, 맨 위가 가장 밝고 따뜻하고 아래로 갈수록 어둡고 차가워지며 사진이 차가우면 열 전체가 차갑게 기울고, 바탕은 깨끗한 순흑이라 검은 티셔츠에 찍힌 그림처럼 보입니다. 색띠 위에는 두 언어의 제목이 겹쳐 가는 글자 아래에 굵은 산세리프 큰 글자가 오고, 그린 것의 이름이 아니라 주인공의 지금 구호이며, 색띠 아래는 상자 안의 큰 글자 하나와 가운뎃점으로 나눈 짧은 말, 오른쪽 아래는 굵은 숫자와 작은 시간 단위이고, 글자색은 화면의 따뜻하고 옅은색, 중국어는 간체입니다.",
+    "traits": [
+      "높이가 같은 굵은 가로 색띠",
+      "밝고 따뜻한색에서 어둡고 차가운색으로",
+      "둥근 단색 평칠 아이콘",
+      "안의 검은 가는 선",
+      "깨끗한 순흑 바탕",
+      "두 언어를 겹친 제목"
+    ],
+    "good": [
+      "윤곽과 자세가 분명한 하나: 자전거 탄 사람, 고양이, 집, 자전거",
+      "둥근 실루엣이 되는 물건이나 작은 취미: 카메라, 레코드, 라켓, 화분",
+      "구도가 약하거나 배경이 어수선하거나 주인공이 아주 작은 사진(주변을 지우고 아이콘만 남깁니다)"
+    ],
+    "poor": [
+      "거리 전체, 사람들, 똑같이 중요한 것이 여러 개인 사진(장면에서는 하나만 남깁니다)",
+      "아이콘 안에 사진의 세부, 빛, 재질을 남기고 싶은 경우",
+      "무지개의 전 색상 색띠, 색이 있거나 장면이 있는 바탕, 글자를 화면 가득 채우는 경우"
+    ]
+  },
+  "ar": {
+    "name": "أيقونة الشرائط المتدرجة",
+    "tagline": "يحوّل عنصر الصورة إلى أيقونة مسطّحة تقف أعلى يمين شرائط تتدرج من الدافئ الفاتح إلى البارد الداكن.",
+    "look": "يصبح أوضح عنصر في الصورة، مع حدوده وبنيته ووقفته، أيقونة صغيرة مسطّحة من بضع كتل ظلّ مستديرة يمكن التعرّف إليها، سواء أكان شخصاً أو حيواناً أو مبنى أو شيئاً، تُملأ بلون الشريط الأعلى ولا يُرسم داخلها سوى بضعة خطوط سوداء رفيعة. تقف في أعلى يمين الشرائط مع فراغ صغير فوق الرأس، بحجم لا يغطي الشرائط ولا يلامس الحافة السفلى للصورة. في الوسط شرائط أفقية سميكة بارتفاع واحد، تخرج من الحافة اليسرى وتنتهي على خط واحد إلى اليمين، وبينها فجوات سوداء ضيقة متساوية؛ الشريط الأعلى هو الأفتح والأدفأ، وكل شريط تحته أغمق وأبرد، وإذا مالت الصورة إلى البارد مالت السلسلة معها، على أرضية سوداء نقية أشبه برسم مطبوع على قميص أسود. فوق الشرائط عنوان بلغتين، سطر رفيع فوق سطر عريض بلا ذيول، شعار بصوت العنصر لا يسمّي ما في الرسم، وتحت الشرائط مربّع فيه حرف كبير وإلى جانبه أسطر قصيرة تفصلها نقاط، وفي أسفل اليمين رقم عريض مع وحدة زمن صغيرة، وكل الكتابة بلون فاتح دافئ واحد، والصينية بالمبسّطة.",
+    "traits": [
+      "شرائط أفقية سميكة متساوية الارتفاع",
+      "من الدافئ الفاتح إلى البارد الداكن",
+      "أيقونة مسطّحة مستديرة واحدة",
+      "خطوط سوداء رفيعة داخل الأيقونة",
+      "أرضية سوداء نقية",
+      "عنوان بلغتين فوق الشرائط"
+    ],
+    "good": [
+      "عنصر واحد بحد واضح ووقفة بيّنة: شخص على دراجة، قطة، بيت، دراجة",
+      "شيء أو هواية صغيرة يمكن أن تصير ظلّاً مستديراً: كاميرا، أسطوانة، مضرب، نبتة في أصيص",
+      "صور ضعيفة التأطير أو بخلفية مزدحمة أو بعنصر صغير جداً، يُحذف ما حولها وتبقى الأيقونة"
+    ],
+    "poor": [
+      "شارع كامل أو حشد أو عدة أشياء متساوية الأهمية، إذ لا يُبقى من المشهد إلا عنصر واحد",
+      "طلب الإبقاء على تفاصيل الصورة أو ضوئها أو خامتها داخل الأيقونة",
+      "طلب قوس قزح بكل درجاته، أو أرضية ملوّنة أو فيها مشهد، أو كتابة تملأ الصورة"
+    ]
+  }
+}
