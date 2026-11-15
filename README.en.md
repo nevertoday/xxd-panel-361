@@ -81,32 +81,40 @@ Each image below is a finished result this Skill made from one photo. The top–
 </table>
 
 <details>
-<summary>Show 12 more</summary>
+<summary>Show 16 more</summary>
 
 <table>
   <tr>
     <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 361 · 05 · Walking red fox"><br><sub>05 · Walking red fox</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 361 · 06 · A horse in a field"><br><sub>06 · A horse in a field</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 361 · 06 · A red barn"><br><sub>06 · A red barn</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 361 · 07 · Beach kayak"><br><sub>07 · Beach kayak</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 361 · 08 · Canvas tent"><br><sub>08 · Canvas tent</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 361 · 07 · A jack-o'-lantern"><br><sub>07 · A jack-o'-lantern</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 361 · 08 · A horse in a field"><br><sub>08 · A horse in a field</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 361 · 09 · Wheelbarrow on gravel"><br><sub>09 · Wheelbarrow on gravel</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 361 · 10 · Wooden wheelbarrow"><br><sub>10 · Wooden wheelbarrow</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 361 · 09 · Beach kayak"><br><sub>09 · Beach kayak</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 361 · 10 · Canvas tent"><br><sub>10 · Canvas tent</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 361 · 11 · White porcelain teapot"><br><sub>11 · White porcelain teapot</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 361 · 12 · Sunflower"><br><sub>12 · Sunflower</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 361 · 11 · Wheelbarrow on gravel"><br><sub>11 · Wheelbarrow on gravel</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 361 · 12 · Wooden wheelbarrow"><br><sub>12 · Wooden wheelbarrow</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 361 · 13 · Fish hanging in a kitchen"><br><sub>13 · Fish hanging in a kitchen</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 361 · 14 · Baguette on linen"><br><sub>14 · Baguette on linen</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 361 · 13 · White porcelain teapot"><br><sub>13 · White porcelain teapot</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 361 · 14 · Sunflower"><br><sub>14 · Sunflower</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 361 · 15 · A water lily"><br><sub>15 · A water lily</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 361 · 16 · Oak in a field"><br><sub>16 · Oak in a field</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 361 · 15 · A row of pineapples"><br><sub>15 · A row of pineapples</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 361 · 16 · Fish hanging in a kitchen"><br><sub>16 · Fish hanging in a kitchen</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 361 · 17 · A single windmill"><br><sub>17 · A single windmill</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 361 · 18 · Baguette on linen"><br><sub>18 · Baguette on linen</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 361 · 19 · A water lily"><br><sub>19 · A water lily</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 361 · 20 · Oak in a field"><br><sub>20 · Oak in a field</sub></td>
   </tr>
 </table>
 
@@ -116,46 +124,50 @@ Each image below is a finished result this Skill made from one photo. The top–
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 361 · 17 · Person with an umbrella"><br><sub>17 · Person with an umbrella</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 361 · 18 · Flamingo"><br><sub>18 · Flamingo</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 361 · 21 · Person with an umbrella"><br><sub>21 · Person with an umbrella</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 361 · 22 · Flamingo"><br><sub>22 · Flamingo</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 361 · 19 · Standing in yellow"><br><sub>19 · Standing in yellow</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 361 · 20 · Standing person"><br><sub>20 · Standing person</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 361 · 23 · Standing in yellow"><br><sub>23 · Standing in yellow</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 361 · 24 · A cattle egret"><br><sub>24 · A cattle egret</sub></td>
   </tr>
 </table>
 
 <details>
-<summary>Show 14 more</summary>
+<summary>Show 16 more</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 361 · 21 · Full-body giraffe"><br><sub>21 · Full-body giraffe</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 361 · 22 · Flamingo on one leg"><br><sub>22 · Flamingo on one leg</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 361 · 25 · Standing person"><br><sub>25 · Standing person</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 361 · 26 · Full-body giraffe"><br><sub>26 · Full-body giraffe</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 361 · 23 · Penguin on a rock"><br><sub>23 · Penguin on a rock</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 361 · 24 · A rabbit"><br><sub>24 · A rabbit</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 361 · 27 · Flamingo on one leg"><br><sub>27 · Flamingo on one leg</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 361 · 28 · Penguin on a rock"><br><sub>28 · Penguin on a rock</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 361 · 25 · Columnar cactus"><br><sub>25 · Columnar cactus</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 361 · 26 · Single sunflower stem"><br><sub>26 · Single sunflower stem</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 361 · 29 · A rabbit"><br><sub>29 · A rabbit</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 361 · 30 · A single candle"><br><sub>30 · A single candle</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 361 · 27 · A bamboo grove"><br><sub>27 · A bamboo grove</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 361 · 28 · A clay pot"><br><sub>28 · A clay pot</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 361 · 31 · Columnar cactus"><br><sub>31 · Columnar cactus</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 361 · 32 · Single sunflower stem"><br><sub>32 · Single sunflower stem</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 361 · 29 · Person with an umbrella"><br><sub>29 · Person with an umbrella</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 361 · 30 · Cactus"><br><sub>30 · Cactus</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 361 · 33 · A bamboo grove"><br><sub>33 · A bamboo grove</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 361 · 34 · A clay pot"><br><sub>34 · A clay pot</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 361 · 31 · Rose"><br><sub>31 · Rose</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 361 · 32 · A floor lamp"><br><sub>32 · A floor lamp</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 361 · 35 · Person with an umbrella"><br><sub>35 · Person with an umbrella</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 361 · 36 · Cactus"><br><sub>36 · Cactus</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 361 · 33 · Orange"><br><sub>33 · Orange</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 361 · 34 · Lighthouse by the sea"><br><sub>34 · Lighthouse by the sea</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 361 · 37 · Rose"><br><sub>37 · Rose</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 361 · 38 · A floor lamp"><br><sub>38 · A floor lamp</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 361 · 39 · Orange"><br><sub>39 · Orange</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-40.png" alt="XXD Panel 361 · 40 · Lighthouse by the sea"><br><sub>40 · Lighthouse by the sea</sub></td>
   </tr>
 </table>
 

@@ -81,32 +81,40 @@ npx skills add https://github.com/nevertoday/xxd-panel-361 --skill xxd-panel-361
 </table>
 
 <details>
-<summary>さらに 12 枚を見る</summary>
+<summary>さらに 16 枚を見る</summary>
 
 <table>
   <tr>
     <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 361 · 05 · 歩くアカギツネ"><br><sub>05 · 歩くアカギツネ</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 361 · 06 · 野原の馬"><br><sub>06 · 野原の馬</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 361 · 06 · 赤い納屋"><br><sub>06 · 赤い納屋</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 361 · 07 · 浜辺のカヤック"><br><sub>07 · 浜辺のカヤック</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 361 · 08 · 帆布のテント"><br><sub>08 · 帆布のテント</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 361 · 07 · ジャック・オー・ランタン"><br><sub>07 · ジャック・オー・ランタン</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 361 · 08 · 野原の馬"><br><sub>08 · 野原の馬</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 361 · 09 · 砂利の上の手押し車"><br><sub>09 · 砂利の上の手押し車</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 361 · 10 · 木の手押し車"><br><sub>10 · 木の手押し車</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 361 · 09 · 浜辺のカヤック"><br><sub>09 · 浜辺のカヤック</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 361 · 10 · 帆布のテント"><br><sub>10 · 帆布のテント</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 361 · 11 · 白磁の急須"><br><sub>11 · 白磁の急須</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 361 · 12 · ヒマワリ"><br><sub>12 · ヒマワリ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 361 · 11 · 砂利の上の手押し車"><br><sub>11 · 砂利の上の手押し車</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 361 · 12 · 木の手押し車"><br><sub>12 · 木の手押し車</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 361 · 13 · 台所に吊るした魚"><br><sub>13 · 台所に吊るした魚</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 361 · 14 · リネンのバゲット"><br><sub>14 · リネンのバゲット</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 361 · 13 · 白磁の急須"><br><sub>13 · 白磁の急須</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 361 · 14 · ヒマワリ"><br><sub>14 · ヒマワリ</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 361 · 15 · スイレン"><br><sub>15 · スイレン</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 361 · 16 · 野のオーク"><br><sub>16 · 野のオーク</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 361 · 15 · 並んだパイナップル"><br><sub>15 · 並んだパイナップル</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 361 · 16 · 台所に吊るした魚"><br><sub>16 · 台所に吊るした魚</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 361 · 17 · 一基の風車"><br><sub>17 · 一基の風車</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 361 · 18 · リネンのバゲット"><br><sub>18 · リネンのバゲット</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 361 · 19 · スイレン"><br><sub>19 · スイレン</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 361 · 20 · 野のオーク"><br><sub>20 · 野のオーク</sub></td>
   </tr>
 </table>
 
@@ -116,46 +124,50 @@ npx skills add https://github.com/nevertoday/xxd-panel-361 --skill xxd-panel-361
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 361 · 17 · 傘を差す人"><br><sub>17 · 傘を差す人</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 361 · 18 · フラミンゴ"><br><sub>18 · フラミンゴ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 361 · 21 · 傘を差す人"><br><sub>21 · 傘を差す人</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 361 · 22 · フラミンゴ"><br><sub>22 · フラミンゴ</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 361 · 19 · 黄衣で立つ"><br><sub>19 · 黄衣で立つ</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 361 · 20 · 立つ人"><br><sub>20 · 立つ人</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 361 · 23 · 黄衣で立つ"><br><sub>23 · 黄衣で立つ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 361 · 24 · アマサギ"><br><sub>24 · アマサギ</sub></td>
   </tr>
 </table>
 
 <details>
-<summary>さらに 14 枚を見る</summary>
+<summary>さらに 16 枚を見る</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 361 · 21 · 全身のキリン"><br><sub>21 · 全身のキリン</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 361 · 22 · 片足のフラミンゴ"><br><sub>22 · 片足のフラミンゴ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 361 · 25 · 立つ人"><br><sub>25 · 立つ人</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 361 · 26 · 全身のキリン"><br><sub>26 · 全身のキリン</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 361 · 23 · 岩のペンギン"><br><sub>23 · 岩のペンギン</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 361 · 24 · ウサギ"><br><sub>24 · ウサギ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 361 · 27 · 片足のフラミンゴ"><br><sub>27 · 片足のフラミンゴ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 361 · 28 · 岩のペンギン"><br><sub>28 · 岩のペンギン</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 361 · 25 · 柱サボテン"><br><sub>25 · 柱サボテン</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 361 · 26 · 一本のヒマワリ"><br><sub>26 · 一本のヒマワリ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 361 · 29 · ウサギ"><br><sub>29 · ウサギ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 361 · 30 · 一本のろうそく"><br><sub>30 · 一本のろうそく</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 361 · 27 · 竹林"><br><sub>27 · 竹林</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 361 · 28 · 陶器の壺"><br><sub>28 · 陶器の壺</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 361 · 31 · 柱サボテン"><br><sub>31 · 柱サボテン</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 361 · 32 · 一本のヒマワリ"><br><sub>32 · 一本のヒマワリ</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 361 · 29 · 傘を差す人"><br><sub>29 · 傘を差す人</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 361 · 30 · サボテン"><br><sub>30 · サボテン</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 361 · 33 · 竹林"><br><sub>33 · 竹林</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 361 · 34 · 陶器の壺"><br><sub>34 · 陶器の壺</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 361 · 31 · バラ"><br><sub>31 · バラ</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 361 · 32 · フロアランプ"><br><sub>32 · フロアランプ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 361 · 35 · 傘を差す人"><br><sub>35 · 傘を差す人</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 361 · 36 · サボテン"><br><sub>36 · サボテン</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 361 · 33 · オレンジ"><br><sub>33 · オレンジ</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 361 · 34 · 海辺の灯台"><br><sub>34 · 海辺の灯台</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 361 · 37 · バラ"><br><sub>37 · バラ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 361 · 38 · フロアランプ"><br><sub>38 · フロアランプ</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 361 · 39 · オレンジ"><br><sub>39 · オレンジ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-40.png" alt="XXD Panel 361 · 40 · 海辺の灯台"><br><sub>40 · 海辺の灯台</sub></td>
   </tr>
 </table>
 
